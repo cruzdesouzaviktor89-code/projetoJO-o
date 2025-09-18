@@ -1,0 +1,21 @@
+=== DIAGNÓSTICO WEBSOCKET - 18/09/2025 ===
+
+PROBLEMA IDENTIFICADO:
+- O WebSocket estava configurado com IP errado (192.168.0.208)
+- Você está conectado no Wi-Fi com IP 192.168.43.61
+
+SOLUÇÃO APLICADA:
+- Atualizado config.mjs: WEBSOCKET_PUBLIC_URL de "http://192.168.0.208:5505/" para "http://192.168.43.61:5505/"
+
+ESTADO ATUAL:
+✅ Servidor Next.js rodando em: http://192.168.43.61:3000
+✅ Servidor Socket.IO rodando em: http://192.168.43.61:5505
+✅ Firewall UFW: INATIVO (não está bloqueando)
+✅ Conectividade WebSocket: FUNCIONANDO
+
+TESTES REALIZADOS:
+- Conexão TCP na porta 5505: OK
+- Resposta do servidor Socket.IO: OK
+- Servidor Next.js respondendo: OK
+
+O WebSocket agora deve funcionar corretamente com o seu dispositivo móvel conectado ao mesmo Wi-Fi.
